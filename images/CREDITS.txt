@@ -1,0 +1,19 @@
+Sumber gambar proyek RunMate:
+Semua foto pelari (17 foto: hero, about, 6 program, 3 event, 6 galeri) berasal dari
+foto yang disediakan langsung oleh pemilik website (diunggah via chat, 30 November 2025).
+Seluruh foto menampilkan pelari pria dengan celana olahraga panjang/celana kompresi,
+dan dipasang berulang ke beberapa slot yang cocok (total 10 foto sumber).
+
+Pemetaan foto sumber -> file website:
+- foto1.jpg  -> hero.jpg, event-city.jpg   (start bareng dari gerbang START)
+- foto2.jpg  -> prog-sunset.jpg, gal-medal.jpg (dua pelari berpose dengan BIB)
+- foto3.jpeg -> about.jpg, gal-water.jpg   (barisan member kaos ungu di jalan berpohon)
+- foto4.jpg  -> prog-morning.jpg, gal-morning.jpg (lari pagi dinding seni kota)
+- foto5.jpg  -> prog-trail.jpg, event-trail.jpg (jalur rumput barisan pinus)
+- foto6.jpeg -> prog-longrun.jpg           (long run jalur aspal tepi danau)
+- foto6.jpg  -> prog-track.jpg, gal-highfive.jpg (sprint lintasan atletik)
+- foto7.jpg  -> event-night.jpg, gal-stretch.jpg (start di lintasan berlampu sorot)
+- foto8.jpg  -> gal-start.jpg              (start sprint lintasan stadion)
+- foto9.jpg  -> prog-kids.jpg              (posisi start dash di lintasan)
+
+logo-runmate.png / logo-runmate-white.png / favicon.png: aset logo komunitas (upload pengguna, diproses).

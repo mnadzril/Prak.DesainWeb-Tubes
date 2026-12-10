@@ -1,0 +1,1811 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="RunMate - Komunitas Running Club dan Pendaftaran Fun Run. Latihan rutin bersama, pacer pendamping, dan event fun run tahunan untuk semua level pelari."
+    />
+    <title>RunMate | Komunitas Running Club &amp; Pendaftaran Fun Run</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,700;0,800;1,700;1,800&amp;family=Inter:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body id="beranda-atas">
+    <header>
+      <nav
+        class="navbar navbar-expand-lg custom-navbar fixed-top"
+        aria-label="Navigasi utama RunMate"
+      >
+        <div class="container">
+          <a
+            class="navbar-brand"
+            href="#beranda"
+            aria-label="RunMate - kembali ke beranda"
+          >
+            <img
+              src="images/logo-runmate.png"
+              alt="Logo RunMate Running Community"
+              width="150"
+              height="28"
+              class="brand-logo"
+            />
+          </a>
+          <button
+            class="navbar-toggler custom-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuUtama"
+            aria-controls="menuUtama"
+            aria-expanded="false"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menuUtama">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+              <li class="nav-item">
+                <a class="nav-link" href="#beranda">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#tentang">Tentang</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#program">Program</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#event">Event &amp; Fun Run</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#galeri">Galeri</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#kontak">Kontak</a>
+              </li>
+              <li class="nav-item ms-lg-3">
+                <a class="btn btn-brand btn-sm px-3 py-2" href="#pendaftaran"
+                  >Gabung RunMate</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="beranda" class="hero d-flex align-items-center">
+        <div class="container hero-inner">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <p class="section-tag tag-light mb-2">
+                Komunitas Running Club &middot; Sejak 2019
+              </p>
+              <h1 class="hero-title mb-3">
+                Lari Lebih Jauh, Bersama
+                <span class="text-accent">Teman Seirama</span>
+              </h1>
+              <p class="hero-lead mb-4">
+                RunMate adalah komunitas running club untuk semua level &mdash;
+                dari pemula yang baru mulai menyapa pagi hingga maratoner
+                berpengalaman. Latihan rutin lima kali seminggu, pacer
+                pendamping di setiap sesi, dan event fun run tahunan yang kami
+                gelar sendiri.
+              </p>
+              <div class="d-flex flex-wrap gap-3 mb-4">
+                <a href="#daftar-funrun" class="btn btn-brand btn-lg px-4"
+                  >Daftar Fun Run 2027</a
+                >
+                <a href="#program" class="btn btn-ghost btn-lg px-4"
+                  >Lihat Program Latihan</a
+                >
+              </div>
+              <ul class="list-unstyled hero-meta d-flex flex-wrap gap-4 mb-0">
+                <li>
+                  <strong>Minggu, 21 Februari 2027</strong><br />RunMate Fun Run
+                  2027
+                </li>
+                <li>
+                  <strong>CFD Sudirman&ndash;Thamrin</strong><br />Jakarta Pusat
+                </li>
+                <li>
+                  <strong>5K &middot; 10K &middot; Kids Dash</strong><br />Kuota
+                  2.000 pelari
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-6">
+              <div class="position-relative">
+                <img
+                  src="images/hero.jpg"
+                  alt="Sekelompok peserta lari pria komunitas RunMate berlari serentak dari gerbang start saat Fun Run pagi hari"
+                  class="img-fluid hero-img"
+                />
+                <div class="hero-float-card shadow-lg">
+                  <p class="mb-0 fw-bold fs-4 text-navy">1.250+</p>
+                  <p class="mb-0 small text-muted">pelari aktif di 5 kota</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="container mt-4">
+        <div class="alert alert-brand alert-dismissible fade show" role="alert">
+          <strong>Pengumuman Early Bird:</strong> harga khusus Rp125.000 untuk
+          kategori 5K RunMate Fun Run 2027 berlaku hingga
+          <strong>10 Januari 2027</strong>. Kuota terbatas untuk 2.000 pelari!
+          <a href="#daftar-funrun" class="alert-link-custom">Daftar sekarang</a
+          >.
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="alert"
+            aria-label="Tutup pengumuman"
+          ></button>
+        </div>
+      </div>
+
+      <section id="tentang" class="section">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <figure class="mb-0 position-relative">
+                <img
+                  src="images/about.jpg"
+                  alt="Para member pria komunitas RunMate berjalan dan berlari bersama memakai kaos komunitas di jalanan kota saat latihan pagi"
+                  class="img-fluid about-img"
+                />
+                <figcaption class="about-caption">
+                  Foto bersama member RunMate saat latihan pagi akhir pekan
+                </figcaption>
+              </figure>
+            </div>
+            <div class="col-lg-6">
+              <p class="section-tag mb-2">Tentang RunMate</p>
+              <h2 class="section-title mb-3">
+                Komunitas yang Menemani Setiap
+                <span class="text-accent-italic">Kilometermu</span>
+              </h2>
+              <p>
+                RunMate berdiri sejak 2019 dari lima pelari yang sepakat bahwa
+                berlari jadi jauh lebih menyenangkan kalau ada teman. Kini kami
+                tumbuh menjadi komunitas dengan cabang di Jakarta, Bandung,
+                Surabaya, Yogyakarta, dan Denpasar. Semua level diterima: yang
+                penting datang, langkah pelan pun tetap dihitung kilometer.
+              </p>
+              <p>Kenapa bergabung dengan RunMate?</p>
+              <ul class="check-list mb-4">
+                <li>
+                  Pacer berpengalaman untuk pace 6:00 menit/km hingga 8:30
+                  menit/km.
+                </li>
+                <li>
+                  Jadwal latihan terstruktur lima sesi per minggu, pagi dan
+                  sore.
+                </li>
+                <li>
+                  Klinik gratis: teknik lari, peregangan, dan pemilihan sepatu.
+                </li>
+                <li>
+                  Diskon pendaftaran event lari mitra di seluruh Indonesia.
+                </li>
+              </ul>
+              <h3 class="h5 fw-bold mb-2">Cara Bergabung</h3>
+              <ol class="step-list mb-4">
+                <li>
+                  Isi form pendaftaran member di bagian bawah halaman ini.
+                </li>
+                <li>
+                  Tunggu balasan konfirmasi via WhatsApp maksimal 1&times;24
+                  jam.
+                </li>
+                <li>Ikuti dua sesi trial gratis bersama kelompok pace-mu.</li>
+                <li>
+                  Terima kit member (kaos, buff, dan kartu digital) di
+                  sekretariat.
+                </li>
+              </ol>
+              <div class="row g-3">
+                <div class="col-6 col-md-3">
+                  <div class="stat-box">
+                    <span class="stat-num">1.250+</span
+                    ><span class="stat-label">Member aktif</span>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="stat-box">
+                    <span class="stat-num">5</span
+                    ><span class="stat-label">Kota cabang</span>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="stat-box">
+                    <span class="stat-num">40+</span
+                    ><span class="stat-label">Event digelar</span>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3">
+                  <div class="stat-box">
+                    <span class="stat-num">7</span
+                    ><span class="stat-label">Tahun berdiri</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="program" class="section section-soft">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-5">
+            <div class="col-lg-8">
+              <p class="section-tag mb-2">Program Latihan</p>
+              <h2 class="section-title mb-3">
+                Enam Program untuk Semua
+                <span class="text-accent-italic">Level</span>
+              </h2>
+              <p class="section-lead">
+                Pilih ritme latihan yang paling pas untukmu. Semua sesi dipandu
+                pacer dan safety runner, dengan rute yang sudah diverifikasi
+                panjangnya.
+              </p>
+            </div>
+          </div>
+          <div class="row g-4">
+            <article class="col-md-6 col-lg-4">
+              <div class="card card-program h-100">
+                <div class="position-relative">
+                  <img
+                    src="images/prog-morning.jpg"
+                    alt="Pelari pria RunMate berlari pagi melewati dinding kota berhias lukisan tangan warna-warni"
+                    class="card-img-top"
+                  />
+                  <span class="badge badge-distance">5 KM</span>
+                </div>
+                <div class="card-body">
+                  <h3 class="h5 fw-bold">Morning Run Together</h3>
+                  <p class="text-muted small mb-2">
+                    Selasa &amp; Kamis &middot; 05.30 WIB &middot; Jalur
+                    Sudirman
+                  </p>
+                  <p class="card-text">
+                    Sesi easy pace untuk menyapa pagi. Rute flat 5 km, cocok
+                    untuk pemula dan pemulihan setelah race.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3 text-end">
+                  <button
+                    type="button"
+                    class="btn btn-outline-brand btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalProgram"
+                    data-title="Morning Run Together"
+                    data-img="images/prog-morning.jpg"
+                    data-alt="Pelari pria RunMate berlari pagi melewati dinding kota berhias lukisan tangan warna-warni"
+                    data-desc="Latihan pagi dua kali seminggu dengan easy pace 7:00-8:30 menit per km. Titik kumpul di patung kuda depan MRT Dukuh Atas, warming up bersama 15 menit sebelum mulai. Gratis untuk member, terbuka untuk non-member sebagai sesi trial."
+                  >
+                    Detail Program
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4">
+              <div class="card card-program h-100">
+                <div class="position-relative">
+                  <img
+                    src="images/prog-track.jpg"
+                    alt="Pelari pria RunMate berlatih sprint di lintasan atletik stadion dengan celana kompresi panjang"
+                    class="card-img-top"
+                  />
+                  <span class="badge badge-distance">TRACK</span>
+                </div>
+                <div class="card-body">
+                  <h3 class="h5 fw-bold">Speed &amp; Interval Training</h3>
+                  <p class="text-muted small mb-2">
+                    Jumat &middot; 18.00 WIB &middot; Lintasan GBK
+                  </p>
+                  <p class="card-text">
+                    Latihan interval 400&ndash;800 meter untuk menambah
+                    kecepatan. Dipandu coach bersertifikasi Atletik Lari
+                    Nusantara.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3 text-end">
+                  <button
+                    type="button"
+                    class="btn btn-outline-brand btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalProgram"
+                    data-title="Speed &amp; Interval Training"
+                    data-img="images/prog-track.jpg"
+                    data-alt="Pelari pria RunMate berlatih sprint di lintasan atletik stadion dengan celana kompresi panjang"
+                    data-desc="Sesi track workout setiap Jumat sore: pemanasan dinamis, repetisi 400-800 meter sesuai target pace, dilanjutkan core strengthening. Disarankan sudah berpengalaman 3 bulan berlari rutin. Member tingkat lanjut mendapat program personalisasi dari coach."
+                  >
+                    Detail Program
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4">
+              <div class="card card-program h-100">
+                <div class="position-relative">
+                  <img
+                    src="images/prog-longrun.jpg"
+                    alt="Pelari pria RunMate menjalani long run di jalur aspal tepi danau dengan pemandangan bukit dan pinus"
+                    class="card-img-top"
+                  />
+                  <span class="badge badge-distance">10&ndash;21 KM</span>
+                </div>
+                <div class="card-body">
+                  <h3 class="h5 fw-bold">Weekend Long Run</h3>
+                  <p class="text-muted small mb-2">
+                    Minggu &middot; 06.00 WIB &middot; Rute Monas&ndash;Ancol
+                  </p>
+                  <p class="card-text">
+                    Bangun daya tahan dengan jarak panjang di akhir pekan. Ada
+                    water station komunitas di titik tengah rute.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3 text-end">
+                  <button
+                    type="button"
+                    class="btn btn-outline-brand btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalProgram"
+                    data-title="Weekend Long Run"
+                    data-img="images/prog-longrun.jpg"
+                    data-alt="Pelari pria RunMate menjalani long run di jalur aspal tepi danau dengan pemandangan bukit dan pinus"
+                    data-desc="Long run bertahap dari 10 km hingga 21 km mengikuti kalender persiapan race. Rute dijalankan santai, bawa-bawa konsep: air, isotonic, dan pisang disediakan di water station komunitas. Cocok untuk persiapan half marathon maupun full marathon."
+                  >
+                    Detail Program
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4">
+              <div class="card card-program h-100">
+                <div class="position-relative">
+                  <img
+                    src="images/prog-trail.jpg"
+                    alt="Pelari pria RunMate berlari trail di jalur rumput hijau dengan barisan pohon pinus"
+                    class="card-img-top"
+                  />
+                  <span class="badge badge-distance">OFF-ROAD</span>
+                </div>
+                <div class="card-body">
+                  <h3 class="h5 fw-bold">Trail Adventure</h3>
+                  <p class="text-muted small mb-2">
+                    Sabtu ke-2 tiap bulan &middot; Puncak &amp; Sentul
+                  </p>
+                  <p class="card-text">
+                    Jelajahi jalur trail dengan pemandangan. Wajib membawa trail
+                    shoes dan air minum minimal 1 liter.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3 text-end">
+                  <button
+                    type="button"
+                    class="btn btn-outline-brand btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalProgram"
+                    data-title="Trail Adventure"
+                    data-img="images/prog-trail.jpg"
+                    data-alt="Pelari pria RunMate berlari trail di jalur rumput hijau dengan barisan pohon pinus"
+                    data-desc="Trip trail bulanan dengan pilihan rute mudah (5 km) dan menantang (12 km). Peserta wajib menggunakan trail shoes, membawa air minum, dan mengikuti briefing keselamatan. Transportasi pooling dari titik kumpul disediakan dengan biaya tambahan."
+                  >
+                    Detail Program
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4">
+              <div class="card card-program h-100">
+                <div class="position-relative">
+                  <img
+                    src="images/prog-kids.jpg"
+                    alt="Pelari pria RunMate bersiap dalam posisi start dash di lintasan atletik saat program Kids Dash"
+                    class="card-img-top"
+                  />
+                  <span class="badge badge-distance">1 KM</span>
+                </div>
+                <div class="card-body">
+                  <h3 class="h5 fw-bold">RunMate Kids Dash</h3>
+                  <p class="text-muted small mb-2">
+                    Edisi bulanan &middot; 07.00 WIB &middot; Taman Menteng
+                  </p>
+                  <p class="card-text">
+                    Lomba lari seru 1 km untuk anak usia 5&ndash;12 tahun. Semua
+                    finisher mendapat medali dan sertifikat.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3 text-end">
+                  <button
+                    type="button"
+                    class="btn btn-outline-brand btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalProgram"
+                    data-title="RunMate Kids Dash"
+                    data-img="images/prog-kids.jpg"
+                    data-alt="Pelari pria RunMate bersiap dalam posisi start dash di lintasan atletik saat program Kids Dash"
+                    data-desc="Program keluarga untuk menanamkan kebiasaan aktif sejak dini. Rute 1 km di area taman yang ditutup dari kendaraan, didampingi pacer orang dewasa. Pendaftaran melalui orang tua/wali, kuota 150 anak per edisi."
+                  >
+                    Detail Program
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4">
+              <div class="card card-program h-100">
+                <div class="position-relative">
+                  <img
+                    src="images/prog-sunset.jpg"
+                    alt="Dua pelari pria RunMate berpose gembira dengan BIB terpasang saat sesi santai Sunset Run Club"
+                    class="card-img-top"
+                  />
+                  <span class="badge badge-distance">ALL LEVEL</span>
+                </div>
+                <div class="card-body">
+                  <h3 class="h5 fw-bold">Sunset Run Club</h3>
+                  <p class="text-muted small mb-2">
+                    Rabu &middot; 18.30 WIB &middot; Lapangan Senayan
+                  </p>
+                  <p class="card-text">
+                    Sesi lari santai menyambut matahari terbenam. Fokus
+                    kebersamaan, konsistensi, dan progres bertahap untuk semua
+                    level.
+                  </p>
+                </div>
+                <div class="card-footer bg-transparent border-0 pb-3 text-end">
+                  <button
+                    type="button"
+                    class="btn btn-outline-brand btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalProgram"
+                    data-title="Sunset Run Club"
+                    data-img="images/prog-sunset.jpg"
+                    data-alt="Dua pelari pria RunMate berpose gembira dengan BIB terpasang saat sesi santai Sunset Run Club"
+                    data-desc="Sesi sore dengan easy pace di rute yang terjaga pencahayaannya. Cocok untuk member yang ingin menambah kilometer ringan setelah jam kerja. Dipandu pacer bersertifikasi dengan rute 5-8 km."
+                  >
+                    Detail Program
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="event" class="section">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-5">
+            <div class="col-lg-8">
+              <p class="section-tag mb-2">Event &amp; Fun Run</p>
+              <h2 class="section-title mb-3">
+                Agenda Lari <span class="text-accent-italic">2027</span>
+              </h2>
+              <p class="section-lead">
+                Tiga event unggulan yang kami selenggarakan langsung.
+                Pendaftaran dibuka melalui form di halaman ini &mdash;
+                konfirmasi pembayaran dikirim via WhatsApp.
+              </p>
+            </div>
+          </div>
+          <div class="row g-4">
+            <article class="col-md-6 col-lg-4">
+              <div class="card card-event h-100">
+                <div class="position-relative">
+                  <img
+                    src="images/event-city.jpg"
+                    alt="Peserta lari pria berlari serentak dari gerbang start saat RunMate Fun Run"
+                    class="card-img-top"
+                  />
+                  <div class="event-date shadow-sm">
+                    <span class="day">21</span><span class="month">Feb</span>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h3 class="h5 fw-bold">RunMate Fun Run 2027</h3>
+                  <ul class="event-meta list-unstyled">
+                    <li>
+                      <span class="meta-label">Lokasi</span>CFD
+                      Sudirman&ndash;Thamrin, Jakarta
+                    </li>
+                    <li>
+                      <span class="meta-label">Kategori</span>5K &middot; 10K
+                      &middot; Kids Dash 1K
+                    </li>
+                    <li><span class="meta-label">Kuota</span>2.000 pelari</li>
+                    <li><span class="meta-label">Harga</span>Mulai Rp75.000</li>
+                  </ul>
+                </div>
+                <div
+                  class="card-footer bg-transparent border-0 pb-3 d-flex gap-2 justify-content-end"
+                >
+                  <a href="#daftar-funrun" class="btn btn-brand btn-sm px-3"
+                    >Daftar</a
+                  >
+                  <button
+                    type="button"
+                    class="btn btn-outline-brand btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalProgram"
+                    data-title="RunMate Fun Run 2027"
+                    data-link="#daftar-funrun"
+                    data-img="images/event-city.jpg"
+                    data-alt="Peserta lari pria berlari serentak dari gerbang start saat RunMate Fun Run"
+                    data-desc="Event jambore tahunan RunMate yang menggelap (menutup) Jalan Sudirman-Thamrin. Setiap peserta menerima jersey finisher, BIB bernomor, medali, dan voucher mitra. Time limit 2 jam untuk 5K dan 3 jam untuk 10K. Ada papan waktu (timing chip) untuk kategori 10K."
+                  >
+                    Detail
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4">
+              <div class="card card-event h-100">
+                <div class="position-relative">
+                  <img
+                    src="images/event-night.jpg"
+                    alt="Pelari pria RunMate bersiap di lintasan stadion yang dilengkapi lampu sorot saat sesi Night Glow Run"
+                    class="card-img-top"
+                  />
+                  <div class="event-date shadow-sm">
+                    <span class="day">17</span><span class="month">Apr</span>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h3 class="h5 fw-bold">RunMate Night Glow Run</h3>
+                  <ul class="event-meta list-unstyled">
+                    <li>
+                      <span class="meta-label">Lokasi</span>Bundaran HI, Jakarta
+                    </li>
+                    <li><span class="meta-label">Kategori</span>5K Glow Run</li>
+                    <li><span class="meta-label">Kuota</span>1.500 pelari</li>
+                    <li><span class="meta-label">Harga</span>Rp175.000</li>
+                  </ul>
+                </div>
+                <div
+                  class="card-footer bg-transparent border-0 pb-3 d-flex gap-2 justify-content-end"
+                >
+                  <a href="#daftar-nightglow" class="btn btn-brand btn-sm px-3"
+                    >Daftar</a
+                  >
+                  <button
+                    type="button"
+                    class="btn btn-outline-brand btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalProgram"
+                    data-title="RunMate Night Glow Run"
+                    data-link="#daftar-nightglow"
+                    data-img="images/event-night.jpg"
+                    data-alt="Pelari pria RunMate bersiap di lintasan stadion yang dilengkapi lampu sorot saat sesi Night Glow Run"
+                    data-desc="Lari malam bertema glow dengan jalur yang diterangi lampu instalasi. Peserta menerima glow kit, BIB berpendar, dan minuman hangat di garis akhir. Start pukul 19.30 WIB setelah ada showcase seni jalanan."
+                  >
+                    Detail
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4">
+              <div class="card card-event h-100">
+                <div class="position-relative">
+                  <img
+                    src="images/event-trail.jpg"
+                    alt="Pelari pria RunMate berlari di jalur hijau berpinus kawasan hutan kota Sentul, Bogor"
+                    class="card-img-top"
+                  />
+                  <div class="event-date shadow-sm">
+                    <span class="day">06</span><span class="month">Jun</span>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h3 class="h5 fw-bold">RunMate Trail Fest Sentul</h3>
+                  <ul class="event-meta list-unstyled">
+                    <li>
+                      <span class="meta-label">Lokasi</span>Hutan Kota Sentul,
+                      Bogor
+                    </li>
+                    <li>
+                      <span class="meta-label">Kategori</span>10K &middot; 21K
+                      Trail
+                    </li>
+                    <li><span class="meta-label">Kuota</span>800 pelari</li>
+                    <li><span class="meta-label">Harga</span>Rp250.000</li>
+                  </ul>
+                </div>
+                <div
+                  class="card-footer bg-transparent border-0 pb-3 d-flex gap-2 justify-content-end"
+                >
+                  <a href="#daftar-trailfest" class="btn btn-brand btn-sm px-3"
+                    >Daftar</a
+                  >
+                  <button
+                    type="button"
+                    class="btn btn-outline-brand btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modalProgram"
+                    data-title="RunMate Trail Fest Sentul"
+                    data-link="#daftar-trailfest"
+                    data-img="images/event-trail.jpg"
+                    data-alt="Pelari pria RunMate berlari di jalur hijau berpinus kawasan hutan kota Sentul, Bogor"
+                    data-desc="Balapan trail resmi dengan rute bukit dan hutan pinus. Kategori 21K memiliki tiga checkpoint dengan penutupan waktu 5 jam. Peserta wajib hadir pada race brief H-1 dan membawa piala air (hydration vest) sendiri."
+                  >
+                    Detail
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pendaftaran-event" class="section">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-5">
+            <div class="col-lg-8">
+              <p class="section-tag mb-2">Pendaftaran Event</p>
+              <h2 class="section-title mb-3">
+                Form Pendaftaran
+                <span class="text-accent-italic">Spesifik Event</span>
+              </h2>
+              <p class="section-lead">
+                Setiap event memiliki form pendaftarannya sendiri. Pilih
+                kategori, lengkapi data peserta, dan konfirmasi pembayaran akan
+                dikirim via WhatsApp. Kolom bertanda * wajib diisi dan
+                divalidasi otomatis oleh HTML5.
+              </p>
+            </div>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-4" id="daftar-funrun">
+              <div class="card form-card form-event-card h-100">
+                <div class="card-body p-4">
+                  <div
+                    class="alert alert-brand alert-success-custom d-none"
+                    role="alert"
+                  >
+                    <strong>Pendaftaran terkirim!</strong> Terima kasih
+                    mendaftar RunMate Fun Run 2027. Konfirmasi pembayaran
+                    dikirim via WhatsApp maksimal 1&times;24 jam.
+                  </div>
+                  <h3 class="h5 fw-bold">RunMate Fun Run 2027</h3>
+                  <p class="text-muted small mb-3">
+                    Minggu, 21 Februari 2027 &middot; CFD
+                    Sudirman&ndash;Thamrin, Jakarta
+                  </p>
+                  <form class="form-event" action="#" method="post">
+                    <div class="mb-3">
+                      <label for="namaFunrun" class="form-label"
+                        >Nama Lengkap <span class="req">*</span></label
+                      >
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="namaFunrun"
+                        name="nama"
+                        placeholder="Nama sesuai identitas untuk BIB"
+                        minlength="3"
+                        maxlength="60"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <label for="emailFunrun" class="form-label"
+                        >Email <span class="req">*</span></label
+                      >
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="emailFunrun"
+                        name="email"
+                        placeholder="nama@email.com"
+                        maxlength="60"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <label for="waFunrun" class="form-label"
+                        >Nomor WhatsApp <span class="req">*</span></label
+                      >
+                      <input
+                        type="tel"
+                        class="form-control"
+                        id="waFunrun"
+                        name="whatsapp"
+                        placeholder="08xxxxxxxxxx"
+                        pattern="[0-9+ \-]{9,16}"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <p class="form-label mb-1">
+                        Kategori Lomba <span class="req">*</span>
+                      </p>
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="radio"
+                          name="kategoriFunrun"
+                          id="katFunrun5k"
+                          value="5K"
+                          required
+                        />
+                        <label class="form-check-label" for="katFunrun5k"
+                          >5K &mdash; Rp150.000
+                          <span class="text-muted small"
+                            >(Early Bird Rp125.000)</span
+                          ></label
+                        >
+                      </div>
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="radio"
+                          name="kategoriFunrun"
+                          id="katFunrun10k"
+                          value="10K"
+                        />
+                        <label class="form-check-label" for="katFunrun10k"
+                          >10K &mdash; Rp200.000</label
+                        >
+                      </div>
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="radio"
+                          name="kategoriFunrun"
+                          id="katFunrunKids"
+                          value="Kids Dash 1K"
+                        />
+                        <label class="form-check-label" for="katFunrunKids"
+                          >Kids Dash 1K &mdash; Rp75.000</label
+                        >
+                      </div>
+                    </div>
+                    <div class="mb-3">
+                      <label for="ukuranFunrun" class="form-label"
+                        >Ukuran Jersey <span class="req">*</span></label
+                      >
+                      <select
+                        class="form-select"
+                        id="ukuranFunrun"
+                        name="ukuran"
+                        required
+                      >
+                        <option value="" selected disabled>
+                          Pilih ukuran jersey...
+                        </option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                      </select>
+                    </div>
+                    <div class="form-check mb-3">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="setujuFunrun"
+                        name="setuju"
+                        value="setuju"
+                        required
+                      />
+                      <label class="form-check-label small" for="setujuFunrun"
+                        >Saya menyetujui syarat &amp; ketentuan lomba.
+                        <span class="req">*</span></label
+                      >
+                    </div>
+                    <button type="submit" class="btn btn-brand w-100">
+                      Kirim Pendaftaran Fun Run 2027
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4" id="daftar-nightglow">
+              <div class="card form-card form-event-card h-100">
+                <div class="card-body p-4">
+                  <div
+                    class="alert alert-brand alert-success-custom d-none"
+                    role="alert"
+                  >
+                    <strong>Pendaftaran terkirim!</strong> Terima kasih
+                    mendaftar RunMate Night Glow Run. Konfirmasi pembayaran
+                    dikirim via WhatsApp maksimal 1&times;24 jam.
+                  </div>
+                  <h3 class="h5 fw-bold">RunMate Night Glow Run</h3>
+                  <p class="text-muted small mb-3">
+                    17 April 2027 &middot; Bundaran HI, Jakarta
+                  </p>
+                  <p class="small mb-3">
+                    Kategori tunggal <strong>5K Glow Run</strong> &mdash;
+                    Rp175.000, termasuk glow kit dan BIB berpendar.
+                  </p>
+                  <form class="form-event" action="#" method="post">
+                    <div class="mb-3">
+                      <label for="namaNight" class="form-label"
+                        >Nama Lengkap <span class="req">*</span></label
+                      >
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="namaNight"
+                        name="nama"
+                        placeholder="Nama sesuai identitas untuk BIB"
+                        minlength="3"
+                        maxlength="60"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <label for="emailNight" class="form-label"
+                        >Email <span class="req">*</span></label
+                      >
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="emailNight"
+                        name="email"
+                        placeholder="nama@email.com"
+                        maxlength="60"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <label for="waNight" class="form-label"
+                        >Nomor WhatsApp <span class="req">*</span></label
+                      >
+                      <input
+                        type="tel"
+                        class="form-control"
+                        id="waNight"
+                        name="whatsapp"
+                        placeholder="08xxxxxxxxxx"
+                        pattern="[0-9+ \-]{9,16}"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <label for="ukuranNight" class="form-label"
+                        >Ukuran Jersey <span class="req">*</span></label
+                      >
+                      <select
+                        class="form-select"
+                        id="ukuranNight"
+                        name="ukuran"
+                        required
+                      >
+                        <option value="" selected disabled>
+                          Pilih ukuran jersey...
+                        </option>
+                        <option value="S">S</option>
+                        <option value="M">M</option>
+                        <option value="L">L</option>
+                        <option value="XL">XL</option>
+                        <option value="XXL">XXL</option>
+                      </select>
+                    </div>
+                    <div class="form-check mb-3">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="setujuNight"
+                        name="setuju"
+                        value="setuju"
+                        required
+                      />
+                      <label class="form-check-label small" for="setujuNight"
+                        >Saya menyetujui syarat &amp; ketentuan lomba.
+                        <span class="req">*</span></label
+                      >
+                    </div>
+                    <button type="submit" class="btn btn-brand w-100">
+                      Kirim Pendaftaran Night Glow Run
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4" id="daftar-trailfest">
+              <div class="card form-card form-event-card h-100">
+                <div class="card-body p-4">
+                  <div
+                    class="alert alert-brand alert-success-custom d-none"
+                    role="alert"
+                  >
+                    <strong>Pendaftaran terkirim!</strong> Terima kasih
+                    mendaftar RunMate Trail Fest Sentul. Konfirmasi pembayaran
+                    dikirim via WhatsApp maksimal 1&times;24 jam.
+                  </div>
+                  <h3 class="h5 fw-bold">RunMate Trail Fest Sentul</h3>
+                  <p class="text-muted small mb-3">
+                    06 Juni 2027 &middot; Hutan Kota Sentul, Bogor
+                  </p>
+                  <form class="form-event" action="#" method="post">
+                    <div class="mb-3">
+                      <label for="namaTrail" class="form-label"
+                        >Nama Lengkap <span class="req">*</span></label
+                      >
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="namaTrail"
+                        name="nama"
+                        placeholder="Nama sesuai identitas untuk BIB"
+                        minlength="3"
+                        maxlength="60"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <label for="emailTrail" class="form-label"
+                        >Email <span class="req">*</span></label
+                      >
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="emailTrail"
+                        name="email"
+                        placeholder="nama@email.com"
+                        maxlength="60"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <label for="waTrail" class="form-label"
+                        >Nomor WhatsApp <span class="req">*</span></label
+                      >
+                      <input
+                        type="tel"
+                        class="form-control"
+                        id="waTrail"
+                        name="whatsapp"
+                        placeholder="08xxxxxxxxxx"
+                        pattern="[0-9+ \-]{9,16}"
+                        required
+                      />
+                    </div>
+                    <div class="mb-3">
+                      <p class="form-label mb-1">
+                        Kategori Trail <span class="req">*</span>
+                      </p>
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="radio"
+                          name="kategoriTrail"
+                          id="katTrail10k"
+                          value="10K Trail"
+                          required
+                        />
+                        <label class="form-check-label" for="katTrail10k"
+                          >10K Trail &mdash; Rp250.000</label
+                        >
+                      </div>
+                      <div class="form-check">
+                        <input
+                          class="form-check-input"
+                          type="radio"
+                          name="kategoriTrail"
+                          id="katTrail21k"
+                          value="21K Trail"
+                        />
+                        <label class="form-check-label" for="katTrail21k"
+                          >21K Trail &mdash; Rp325.000</label
+                        >
+                      </div>
+                    </div>
+                    <div class="mb-3">
+                      <label for="catatanTrail" class="form-label"
+                        >Catatan untuk Panitia (opsional)</label
+                      >
+                      <textarea
+                        class="form-control"
+                        id="catatanTrail"
+                        name="catatan"
+                        rows="2"
+                        maxlength="300"
+                        placeholder="Contoh: kontak darurat atau pertanyaan seputar hydration vest"
+                      ></textarea>
+                    </div>
+                    <div class="form-check mb-3">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="setujuTrail"
+                        name="setuju"
+                        value="setuju"
+                        required
+                      />
+                      <label class="form-check-label small" for="setujuTrail"
+                        >Saya menyetujui syarat &amp; ketentuan lomba.
+                        <span class="req">*</span></label
+                      >
+                    </div>
+                    <button type="submit" class="btn btn-brand w-100">
+                      Kirim Pendaftaran Trail Fest Sentul
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="galeri" class="section section-soft">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-5">
+            <div class="col-lg-8">
+              <p class="section-tag mb-2">Galeri Kegiatan</p>
+              <h2 class="section-title mb-3">
+                Momen-Momen <span class="text-accent-italic">Terbaik Kami</span>
+              </h2>
+              <p class="section-lead">
+                Dokumentasi latihan dan event RunMate sepanjang tahun 2026.
+              </p>
+            </div>
+          </div>
+          <div class="row g-4">
+            <figure class="col-sm-6 col-lg-4 mb-0">
+              <img
+                src="images/gal-start.jpg"
+                alt="Pelari pria berlatih start sprint di lintasan atletik stadion"
+                class="gallery-img"
+              />
+            </figure>
+            <figure class="col-sm-6 col-lg-4 mb-0">
+              <img
+                src="images/gal-water.jpg"
+                alt="Barisan member pria komunitas RunMate berlari santai bersama di jalan berpohon"
+                class="gallery-img"
+              />
+            </figure>
+            <figure class="col-sm-6 col-lg-4 mb-0">
+              <img
+                src="images/gal-medal.jpg"
+                alt="Dua pelari pria RunMate merayakan finis dengan membentangkan tangan membentuk huruf V"
+                class="gallery-img"
+              />
+            </figure>
+            <figure class="col-sm-6 col-lg-4 mb-0">
+              <img
+                src="images/gal-highfive.jpg"
+                alt="Pelari pria RunMate beraksis sprint penuh tenaga di lintasan atletik"
+                class="gallery-img"
+              />
+            </figure>
+            <figure class="col-sm-6 col-lg-4 mb-0">
+              <img
+                src="images/gal-stretch.jpg"
+                alt="Pelari pria melakukan pemanasan posisi start di lintasan sebelum sesi latihan"
+                class="gallery-img"
+              />
+            </figure>
+            <figure class="col-sm-6 col-lg-4 mb-0">
+              <img
+                src="images/gal-morning.jpg"
+                alt="Pelari pria berlari pagi melewati dinding seni kota saat sesi Morning Run"
+                class="gallery-img"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimoni" class="section">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-5">
+            <div class="col-lg-8">
+              <p class="section-tag mb-2">Testimoni Member</p>
+              <h2 class="section-title mb-3">
+                Kata Mereka yang Sudah
+                <span class="text-accent-italic">Seirama</span>
+              </h2>
+            </div>
+          </div>
+          <div class="row g-4">
+            <article class="col-md-4">
+              <div class="card card-testimonial h-100">
+                <div class="card-body">
+                  <p class="quote-mark">&ldquo;</p>
+                  <p class="card-text">
+                    Aku mulai dari nggak bisa lari 1 km, sekarang sudah
+                    menyelesaikan dua half marathon. Pacer di RunMate sabar
+                    banget ngajarin langkah dan napas.
+                  </p>
+                  <p class="testimonial-author mb-0">
+                    <strong>Dinda Ayu Prameswari</strong><br /><span
+                      class="text-muted small"
+                      >Member sejak 2023 &middot; 10K &amp; 21K finisher</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-4">
+              <div class="card card-testimonial h-100">
+                <div class="card-body">
+                  <p class="quote-mark">&ldquo;</p>
+                  <p class="card-text">
+                    Anakku ikut Kids Dash tiap bulan dan sekarang ikut
+                    stretching bareng aku tiap pagi. Komunitasnya bikin olahraga
+                    jadi momen keluarga.
+                  </p>
+                  <p class="testimonial-author mb-0">
+                    <strong>Sari Kusumaningrum</strong><br /><span
+                      class="text-muted small"
+                      >Member sejak 2024 &middot; ibu dua anak</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-4">
+              <div class="card card-testimonial h-100">
+                <div class="card-body">
+                  <p class="quote-mark">&ldquo;</p>
+                  <p class="card-text">
+                    Trail Adventure-nya keren. Guide-nya paham jalur,
+                    briefing-nya jelas, dan rutenya memang menantang tapi tetap
+                    aman untuk pemula trail.
+                  </p>
+                  <p class="testimonial-author mb-0">
+                    <strong>Rizky Pratama</strong><br /><span
+                      class="text-muted small"
+                      >Member sejak 2022 &middot; trail runner</span
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pendaftaran" class="section section-dark">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-5">
+            <div class="col-lg-8">
+              <p class="section-tag tag-light mb-2">Pendaftaran Member</p>
+              <h2 class="section-title text-white mb-3">
+                Gabung Jadi <span class="text-accent">Member RunMate</span>
+              </h2>
+              <p class="section-lead text-white-50">
+                Form pendaftaran member baru komunitas RunMate. Untuk
+                pendaftaran event lari, silakan gunakan form spesifik pada
+                setiap event di bagian Event &amp; Fun Run. Kolom bertanda *
+                wajib diisi, dan format email serta nomor WhatsApp akan
+                divalidasi otomatis.
+              </p>
+            </div>
+          </div>
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-7">
+              <div class="card form-card shadow-lg">
+                <div class="card-body p-4 p-md-5">
+                  <div
+                    class="alert alert-brand alert-success-custom d-none"
+                    id="alertSukses"
+                    role="alert"
+                  >
+                    <strong>Pendaftaran terkirim!</strong> Terima kasih sudah
+                    bergabung dengan RunMate. Tim kami akan mengirimkan
+                    konfirmasi via WhatsApp maksimal 1&times;24 jam.
+                  </div>
+
+                  <form id="formPendaftaran" action="#" method="post">
+                    <div class="row g-3">
+                      <div class="col-md-6">
+                        <label for="nama" class="form-label"
+                          >Nama Lengkap <span class="req">*</span></label
+                        >
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="nama"
+                          name="nama"
+                          placeholder="Contoh: Alya Rahmadani"
+                          minlength="3"
+                          maxlength="60"
+                          required
+                        />
+                        <div class="form-text">
+                          Nama sesuai identitas untuk BIB dan sertifikat.
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="email" class="form-label"
+                          >Email <span class="req">*</span></label
+                        >
+                        <input
+                          type="email"
+                          class="form-control"
+                          id="email"
+                          name="email"
+                          placeholder="nama@email.com"
+                          maxlength="60"
+                          required
+                        />
+                        <div class="form-text">
+                          Untuk e-ticket dan informasi event.
+                        </div>
+                      </div>
+                      <div class="col-md-6">
+                        <label for="whatsapp" class="form-label"
+                          >Nomor WhatsApp <span class="req">*</span></label
+                        >
+                        <input
+                          type="tel"
+                          class="form-control"
+                          id="whatsapp"
+                          name="whatsapp"
+                          placeholder="08xxxxxxxxxx"
+                          pattern="[0-9+ \-]{9,16}"
+                          required
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <label for="kategori" class="form-label"
+                          >Kategori yang Didaftarkan
+                          <span class="req">*</span></label
+                        >
+                        <select
+                          class="form-select"
+                          id="kategori"
+                          name="kategori"
+                          required
+                        >
+                          <option value="" selected disabled>
+                            Pilih kategori...
+                          </option>
+                          <option value="member">
+                            Membership Komunitas (Gratis)
+                          </option>
+                          <option value="trial">
+                            Sesi Trial Program Latihan (Gratis)
+                          </option>
+                        </select>
+                      </div>
+                      <div class="col-12">
+                        <p class="form-label mb-1">
+                          Ukuran Jersey <span class="req">*</span>
+                        </p>
+                        <div class="d-flex flex-wrap gap-3 ps-1">
+                          <div class="form-check form-check-inline mb-0">
+                            <input
+                              class="form-check-input"
+                              type="radio"
+                              name="ukuran"
+                              id="ukuranS"
+                              value="S"
+                              required
+                            />
+                            <label class="form-check-label" for="ukuranS"
+                              >S</label
+                            >
+                          </div>
+                          <div class="form-check form-check-inline mb-0">
+                            <input
+                              class="form-check-input"
+                              type="radio"
+                              name="ukuran"
+                              id="ukuranM"
+                              value="M"
+                              required
+                            />
+                            <label class="form-check-label" for="ukuranM"
+                              >M</label
+                            >
+                          </div>
+                          <div class="form-check form-check-inline mb-0">
+                            <input
+                              class="form-check-input"
+                              type="radio"
+                              name="ukuran"
+                              id="ukuranL"
+                              value="L"
+                              required
+                            />
+                            <label class="form-check-label" for="ukuranL"
+                              >L</label
+                            >
+                          </div>
+                          <div class="form-check form-check-inline mb-0">
+                            <input
+                              class="form-check-input"
+                              type="radio"
+                              name="ukuran"
+                              id="ukuranXL"
+                              value="XL"
+                              required
+                            />
+                            <label class="form-check-label" for="ukuranXL"
+                              >XL</label
+                            >
+                          </div>
+                          <div class="form-check form-check-inline mb-0">
+                            <input
+                              class="form-check-input"
+                              type="radio"
+                              name="ukuran"
+                              id="ukuranXXL"
+                              value="XXL"
+                              required
+                            />
+                            <label class="form-check-label" for="ukuranXXL"
+                              >XXL</label
+                            >
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <label for="pesan" class="form-label"
+                          >Catatan untuk Panitia (opsional)</label
+                        >
+                        <textarea
+                          class="form-control"
+                          id="pesan"
+                          name="pesan"
+                          rows="3"
+                          maxlength="300"
+                          placeholder="Contoh: kondisi medis khusus, permintaan kelompok pace, atau pertanyaan seputar event"
+                        ></textarea>
+                      </div>
+                      <div class="col-12">
+                        <div class="form-check">
+                          <input
+                            class="form-check-input"
+                            type="checkbox"
+                            value="setuju"
+                            id="setuju"
+                            name="setuju"
+                            required
+                          />
+                          <label class="form-check-label" for="setuju">
+                            Saya menyetujui
+                            <button
+                              type="button"
+                              class="link-syarat"
+                              data-bs-toggle="modal"
+                              data-bs-target="#modalSK"
+                            >
+                              Syarat &amp; Ketentuan
+                            </button>
+                            pendaftaran RunMate. <span class="req">*</span>
+                          </label>
+                        </div>
+                      </div>
+                      <div class="col-12 mt-4">
+                        <button
+                          type="submit"
+                          class="btn btn-brand btn-lg w-100"
+                        >
+                          Kirim Pendaftaran
+                        </button>
+                        <p class="form-text mt-3 mb-0 text-center">
+                          Form ini demonstrasi untuk keperluan ujian &mdash;
+                          data tidak dikirim ke server.
+                        </p>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="card info-card h-100">
+                <div class="card-body p-4 p-md-5">
+                  <h3 class="h5 fw-bold text-white mb-3">
+                    Jadwal Latihan Bersama Member
+                  </h3>
+                  <ol class="rundown-list mb-4">
+                    <li>
+                      <strong>Senin &amp; Kamis, 05.30</strong> &mdash; Morning
+                      Run Together di Jalur Sudirman
+                    </li>
+                    <li>
+                      <strong>Jumat, 18.00</strong> &mdash; Speed &amp; Interval
+                      Training di Lintasan GBK
+                    </li>
+                    <li>
+                      <strong>Rabu, 18.30</strong> &mdash; Sunset Run Club di
+                      Lapangan Senayan
+                    </li>
+                    <li>
+                      <strong>Minggu, 06.00</strong> &mdash; Weekend Long Run
+                      rute Monas&ndash;Ancol
+                    </li>
+                    <li>
+                      <strong>Sabtu ke-2 tiap bulan</strong> &mdash; Trail
+                      Adventure di Puncak &amp; Sentul
+                    </li>
+                  </ol>
+                  <h3 class="h5 fw-bold text-white mb-3">
+                    Yang Diperoleh Member
+                  </h3>
+                  <ul class="rundown-list mb-0">
+                    <li>
+                      Kit member: kaos komunitas, buff, dan kartu member digital
+                    </li>
+                    <li>
+                      Pacer dan safety runner pendamping di setiap sesi latihan
+                    </li>
+                    <li>
+                      Klinik gratis: teknik lari, peregangan, dan pemilihan
+                      sepatu
+                    </li>
+                    <li>
+                      Diskon pendaftaran event lari mitra di seluruh Indonesia
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontak" class="section pb-5">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-5">
+            <div class="col-lg-8">
+              <p class="section-tag mb-2">Kontak</p>
+              <h2 class="section-title mb-3">
+                Hubungi <span class="text-accent-italic">RunMate</span>
+              </h2>
+              <p class="section-lead">
+                Sekretariat kami buka setiap hari kerja. Sapa kami di media
+                sosial juga, ya!
+              </p>
+            </div>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="contact-box h-100">
+                <h3 class="h6 fw-bold text-uppercase">Sekretariat</h3>
+                <p class="mb-0">
+                  Jl. Kemang Timur No. 88<br />Jakarta Selatan, DKI Jakarta
+                  12730
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="contact-box h-100">
+                <h3 class="h6 fw-bold text-uppercase">Jam Layanan</h3>
+                <p class="mb-0">
+                  Senin&ndash;Jumat: 09.00&ndash;17.00 WIB<br />Sabtu:
+                  08.00&ndash;12.00 WIB (saat ada sesi latihan)
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="contact-box h-100">
+                <h3 class="h6 fw-bold text-uppercase">
+                  Telepon &amp; Media Sosial
+                </h3>
+                <p class="mb-0">
+                  WhatsApp: +62 812-3456-7890<br />
+                  Email:
+                  <a href="mailto:halo@runmate.id" class="link-accent"
+                    >halo@runmate.id</a
+                  ><br />
+                  <a
+                    href="https://www.instagram.com/runmate.id"
+                    target="_blank"
+                    rel="noopener"
+                    class="link-accent"
+                    >Instagram @runmate.id</a
+                  >
+                  &middot;
+                  <a
+                    href="https://www.strava.com/clubs/runmate"
+                    target="_blank"
+                    rel="noopener"
+                    class="link-accent"
+                    >Strava RunMate</a
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-brand-dark">
+      <div class="container py-5">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <img
+              src="images/logo-runmate-white.png"
+              alt="Logo putih RunMate Running Community"
+              width="180"
+              height="33"
+              class="footer-logo mb-3"
+            />
+            <p class="footer-desc">
+              Komunitas running club untuk semua level. Latihan rutin, pacer
+              pendamping, dan event fun run tahunan. Sapa kami di rute &mdash;
+              pelan boleh, berhenti jangan.
+            </p>
+          </div>
+          <div class="col-6 col-lg-2">
+            <h3 class="footer-heading">Jelajahi</h3>
+            <ul class="footer-list">
+              <li><a href="#beranda">Beranda</a></li>
+              <li><a href="#tentang">Tentang</a></li>
+              <li><a href="#program">Program</a></li>
+              <li><a href="#event">Event &amp; Fun Run</a></li>
+              <li><a href="#galeri">Galeri</a></li>
+              <li><a href="#pendaftaran">Pendaftaran Member</a></li>
+              <li><a href="#pendaftaran-event">Pendaftaran Event</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h3 class="footer-heading">Program Populer</h3>
+            <ul class="footer-list">
+              <li><a href="#program">Morning Run Together</a></li>
+              <li><a href="#program">Speed &amp; Interval Training</a></li>
+              <li><a href="#program">Weekend Long Run</a></li>
+              <li><a href="#program">Trail Adventure</a></li>
+              <li><a href="#program">RunMate Kids Dash</a></li>
+              <li><a href="#program">Sunset Run Club</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <h3 class="footer-heading">Media Sosial</h3>
+            <ul class="footer-list">
+              <li>
+                <a
+                  href="https://www.instagram.com/runmate.id"
+                  target="_blank"
+                  rel="noopener"
+                  >Instagram</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.strava.com/clubs/runmate"
+                  target="_blank"
+                  rel="noopener"
+                  >Strava Club</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.tiktok.com/@runmate.id"
+                  target="_blank"
+                  rel="noopener"
+                  >TikTok</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.youtube.com/@runmate.id"
+                  target="_blank"
+                  rel="noopener"
+                  >YouTube</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <p class="mb-0">
+            &copy; 2027 RunMate Running Community &middot; Proyek Ujian Akhir
+            Semester Praktikum Desain Web &middot; Dibangun dengan HTML5, CSS,
+            dan Bootstrap 5
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="modal fade"
+      id="modalProgram"
+      tabindex="-1"
+      aria-labelledby="mpTitle"
+      aria-hidden="true"
+    >
+      <div
+        class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"
+      >
+        <div class="modal-content modal-custom">
+          <div class="modal-header">
+            <h4 class="modal-title fw-bold" id="mpTitle">Detail Program</h4>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Tutup"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <img
+              src="images/prog-morning.jpg"
+              alt="Gambar program terpilih"
+              id="mpImg"
+              class="img-fluid rounded-3 mb-3 modal-img"
+            />
+            <p id="mpDesc" class="mb-3">Deskripsi program.</p>
+            <p class="small text-muted mb-0">
+              Informasi &amp; pendaftaran: hubungi sekretariat via WhatsApp +62
+              812-3456-7890 atau gunakan form pendaftaran yang tersedia di
+              halaman ini.
+            </p>
+          </div>
+          <div class="modal-footer" id="mpFooter">
+            <a
+              id="mpDaftar"
+              href="#daftar-funrun"
+              class="btn btn-brand btn-sm"
+              data-bs-dismiss="modal"
+              >Daftar Sekarang</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="modalSK"
+      tabindex="-1"
+      aria-labelledby="skTitle"
+      aria-hidden="true"
+    >
+      <div
+        class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"
+      >
+        <div class="modal-content modal-custom">
+          <div class="modal-header">
+            <h4 class="modal-title fw-bold" id="skTitle">
+              Syarat &amp; Ketentuan Pendaftaran
+            </h4>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Tutup"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p>
+              Dengan mendaftar sebagai member maupun peserta event RunMate,
+              peserta menyatakan memahami dan menyetujui:
+            </p>
+            <ol class="sk-list">
+              <li>
+                Peserta berusia minimal 13 tahun; kategori Kids Dash hanya untuk
+                usia 5&ndash;12 tahun dengan pendampingan orang tua/wali.
+              </li>
+              <li>
+                Peserta menyatakan dalam kondisi sehat dan mampu mengikuti
+                keseluruhan rute sesuai kategori yang dipilih.
+              </li>
+              <li>
+                Nomor BIB bersifat personal dan tidak dapat dipindahtangankan
+                kepada orang lain.
+              </li>
+              <li>
+                Pengambilan paket (BIB, jersey, dan kit) dilakukan pada sesi H-1
+                di sekretariat event.
+              </li>
+              <li>
+                Biaya pendaftaran yang sudah dibayarkan tidak dapat
+                dikembalikan, kecuali event dibatalkan oleh penyelenggara.
+              </li>
+              <li>
+                Peserta dijamin asuransi kecelakaan selama berlangsungnya event
+                sesuai data yang diisi pada form pendaftaran.
+              </li>
+              <li>
+                Dokumentasi foto/video peserta selama kegiatan dapat digunakan
+                RunMate untuk publikasi media resmi komunitas.
+              </li>
+              <li>
+                Time limit rute: 2 jam untuk kategori 5K, 3 jam untuk 10K, dan 5
+                jam untuk 21K.
+              </li>
+            </ol>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-brand btn-sm"
+              data-bs-dismiss="modal"
+            >
+              Saya Mengerti
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+      document
+        .querySelectorAll(
+          '#menuUtama .nav-link, .navbar-brand, .footer-list a, .hero a[href^="#"]',
+        )
+        .forEach(function (tautan) {
+          tautan.addEventListener("click", function () {
+            var menu = document.getElementById("menuUtama");
+            if (menu.classList.contains("show")) {
+              bootstrap.Collapse.getOrCreateInstance(menu).hide();
+            }
+          });
+        });
+
+      var modalProgram = document.getElementById("modalProgram");
+      modalProgram.addEventListener("show.bs.modal", function (kejadian) {
+        var tombol = kejadian.relatedTarget;
+        if (!tombol) {
+          return;
+        }
+        document.getElementById("mpTitle").textContent =
+          tombol.getAttribute("data-title");
+        var gambar = document.getElementById("mpImg");
+        gambar.src = tombol.getAttribute("data-img");
+        gambar.alt =
+          tombol.getAttribute("data-alt") || tombol.getAttribute("data-title");
+        document.getElementById("mpDesc").textContent =
+          tombol.getAttribute("data-desc");
+        var tujuanDaftar = tombol.getAttribute("data-link");
+        var footerModal = document.getElementById("mpFooter");
+        if (tujuanDaftar) {
+          document
+            .getElementById("mpDaftar")
+            .setAttribute("href", tujuanDaftar);
+          footerModal.classList.remove("d-none");
+        } else {
+          footerModal.classList.add("d-none");
+        }
+      });
+
+      document.querySelectorAll("form.form-event").forEach(function (form) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var notifikasi = form
+            .closest(".card-body")
+            .querySelector(".alert-success-custom");
+          notifikasi.classList.remove("d-none");
+          notifikasi.scrollIntoView({ behavior: "smooth", block: "center" });
+          form.reset();
+        });
+      });
+
+      var formPendaftaran = document.getElementById("formPendaftaran");
+      formPendaftaran.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var notifikasi = document.getElementById("alertSukses");
+        notifikasi.classList.remove("d-none");
+        notifikasi.scrollIntoView({ behavior: "smooth", block: "center" });
+        formPendaftaran.reset();
+      });
+    </script>
+  </body>
+</html>
